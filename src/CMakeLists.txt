@@ -69,4 +69,8 @@ target_compile_options(openthread-b91 PRIVATE
 target_include_directories(openthread-b91 PRIVATE
     ${OT_PUBLIC_INCLUDES}
     ${PROJECT_SOURCE_DIR}/openthread/examples/platforms
+    ${PROJECT_SOURCE_DIR}/third_party/telink/b91/bootstrap
+    ${PROJECT_SOURCE_DIR}/third_party/telink/b91/common
+    ${PROJECT_SOURCE_DIR}/third_party/telink/b91/drivers
+    ${PROJECT_SOURCE_DIR}/third_party/telink/b91/drivers/reg_include
 )
