@@ -44,10 +44,6 @@ target_compile_definitions(ot-config INTERFACE
 
 target_include_directories(ot-config INTERFACE
     ${PROJECT_SOURCE_DIR}/src
-    ${PROJECT_SOURCE_DIR}/third_party/telink/b91/bootstrap
-    ${PROJECT_SOURCE_DIR}/third_party/telink/b91/common
-    ${PROJECT_SOURCE_DIR}/third_party/telink/b91/drivers
-    ${PROJECT_SOURCE_DIR}/third_party/telink/b91/drivers/reg_include
 )
 
 add_subdirectory(src)

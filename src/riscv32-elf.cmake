@@ -28,11 +28,10 @@
 
 set(CMAKE_SYSTEM_NAME              Generic)
 set(CMAKE_SYSTEM_PROCESSOR         RISCV32)
+set(CMAKE_TRY_COMPILE_TARGET_TYPE  STATIC_LIBRARY)
 
 set(CMAKE_C_COMPILER               riscv32-elf-gcc)
-set(CMAKE_C_COMPILER_FORCED        TRUE)
 set(CMAKE_CXX_COMPILER             riscv32-elf-g++)
-set(CMAKE_CXX_COMPILER_FORCED      TRUE)
 #set(CMAKE_ASM_COMPILER             riscv32-elf-as)
 set(CMAKE_RANLIB                   riscv32-elf-ranlib)
 
