@@ -43,7 +43,7 @@ set_target_properties(
     openthread-b91
     PROPERTIES
         C_STANDARD 99
-        CXX_STANDARD 11
+        CXX_STANDARD 17
 )
 
 target_link_libraries(openthread-b91
